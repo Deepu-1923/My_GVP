@@ -72,8 +72,10 @@ Firebase serves as the backend foundation of MyGVP. Firebase Authentication is i
 
 The application uses these services to connect its different user modules with a common backend, supporting access to relevant information across the platform. This integration forms the data layer connecting the Android application with its academic and campus-related functionalities.
 <!-- <img width="335" height="298" alt="image" src="https://github.com/user-attachments/assets/24e4dbf5-111d-441e-8d6e-59d1b18d0970" /> -->
-
-![MyGVP Login](screenshots/database.png)
+<p align="center">
+  <img src="screenshots/database.png" width="250" alt="MyGVP Login">
+</p>
+<!-- ![MyGVP Login](screenshots/database.png) -->
 
 
 ### Application Development
