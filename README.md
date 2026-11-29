@@ -104,9 +104,21 @@ The overall approach was to keep the application modular, maintain distinct user
 - Further improvements to academic reporting and campus services.
 - Additional enhancements to application usability and performance.
 
-## 7. Project Information
+## 7. Project Overview & Team Details
 
-**Project:** MyGVP – Campus Management Application  
-**Institution:** Gayatri Vidya Parishad For Degree and PG Courses(A)
-**Platform:** Android  
-**Development:** Collaborative team project
+MyGVP is an academic software development project undertaken at Gayatri Vidya Parishad College for Degree and PG Courses (A). The application was developed to provide a centralized digital platform for students, faculty, and administrators to access essential academic information and campus services. The project involved collaborative development, covering application design, backend integration, and implementation of role-based functionalities.
+
+### Project Details
+
+- **Project Name:** MyGVP – Campus Management Application
+- **Institution:** Gayatri Vidya Parishad College for Degree and PG Courses (A)
+- **Platform:** Android
+- **Project Type:** Academic Team Project
+- **Development Approach:** Collaborative Software Development
+- **Technology Stack:** Java, XML, Firebase Authentication, Firebase Realtime Database
+
+### Team Leadership
+
+**Role: Team Lead**
+
+As the Team Lead, I coordinated the development team and contributed to planning, implementation, and integration of the application's modules. I also helped ensure consistency across the application and supported the team throughout the development process, from initial design to final implementation.
