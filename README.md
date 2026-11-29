@@ -104,6 +104,47 @@ The overall approach was to keep the application modular, maintain distinct user
 - Further improvements to academic reporting and campus services.
 - Additional enhancements to application usability and performance.
 
+
+## 8. Application Modules & Role-Based Functionality
+
+MyGVP is structured around three user roles: Student, Faculty, and Administrator. Each role has a dedicated login interface and access to a separate dashboard based on its responsibilities. This role-based architecture organizes academic information and administrative operations within a single Android application. Users are authenticated before accessing their respective modules, with email-based OTP verification providing an additional layer of login security.
+
+### 8.1 Student Module
+
+The Student Module provides a personalized interface for accessing academic information and campus services. It brings together student-related resources, including academic records, fee information, learning materials, achievements, and institutional updates. Students can also explore faculty information, browse the campus gallery, and interact with ChatGVP for academic and campus-related queries. The achievement portal includes certificate uploads with text recognition through Google ML Kit OCR, helping students maintain a digital record of their accomplishments.
+
+**Key Features:**
+- Attendance and examination-related information
+- Fee details
+- Syllabus and academic calendar
+- Achievement management with OCR-based text recognition
+- Faculty and student directories
+- Campus gallery
+- ChatGVP – AI-powered assistant
+
+### 8.2 Faculty Module
+
+The Faculty Module provides a dedicated access point for faculty members through the application's role-based authentication system. It separates faculty access from student and administrator access, ensuring that users enter the interface intended for their role. Faculty members can use the institutional resources and application services made available through their dashboard. The module forms an important part of MyGVP's centralized structure by connecting faculty access with the wider campus information system.
+
+**Key Features:**
+- Dedicated faculty login and dashboard
+- Faculty profile and departmental information
+- Access to available institutional resources
+- ChatGVP assistance for academic and campus-related queries
+
+### 8.3 Administrator Module
+
+The Administrator Module acts as the management interface of MyGVP, providing tools to maintain student and faculty records. Administrators can manage user information, update faculty profiles, and import student data through Excel spreadsheets. The dashboard also provides access to fee management and notice broadcasting functionalities. With Firebase Realtime Database integration, administrative changes can be synchronized with the application, helping maintain consistent information across the platform.
+
+**Key Features:**
+- Student record management
+- Faculty profile management
+- Add, edit, and delete user records
+- Bulk student data import using Excel files
+- Fee management
+- Broadcast notices
+- Administrative dashboard and system overview
+
 ## 7. Project Overview & Team Details
 
 MyGVP is an academic software development project undertaken at Gayatri Vidya Parishad College for Degree and PG Courses (A). The application was developed to provide a centralized digital platform for students, faculty, and administrators to access essential academic information and campus services. The project involved collaborative development, covering application design, backend integration, and implementation of role-based functionalities.
